@@ -333,9 +333,9 @@ list.Parent = changelog
 --==================================================
 
 local changes = {
-    "Webhook Server",
-    "Halloween Event",
-    "Fixed Some Bug",
+    "Fixed auto farm",
+    "Supports all Roblox language",
+    "Auto Farm and other features are now working across all supported languages",
     "Change Loader",
 }
 
